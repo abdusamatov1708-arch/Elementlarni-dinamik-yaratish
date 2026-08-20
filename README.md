@@ -1,0 +1,1 @@
+# Elementlarni-dinamik-yaratish
